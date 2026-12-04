@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+
+    <style>
+        body {
+            background-color: white;
+            color: black;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        fieldset {
+            border: 2px solid black;
+            width: 400px;
+            margin: auto;
+            padding: 15px;
+        }
+
+        legend {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            border: 1px solid black;
+            padding: 4px;
+        }
+
+        input[type="submit"], input[type="reset"], button {
+            background-color: black;
+            color: white;
+            padding: 6px 12px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>College Student Registration Form</h1>
+
+    <form>
+        <fieldset>
+            <legend>Student Details</legend>
+
+            <label>Full Name:</label><br>
+            <input type="text" name="fullname" placeholder="Enter your name" required><br><br>
+
+            <label>Email:</label><br>
+            <input type="text" name="email" placeholder="Enter your email" required><br><br>
+
+            <label>Phone Number:</label><br>
+            <input type="text" name="phone" placeholder="Enter phone number" maxlength="10"><br><br>
+
+            <label>Date of Birth:</label><br>
+            <input type="date" name="dob"><br><br>
+
+            <label>Age:</label><br>
+            <input type="number" name="age" min="15" max="40"><br><br>
+
+            <!-- PASSWORD FIELDS -->
+            <label>Password:</label><br>
+            <input type="password" name="password" required><br><br>
+
+            <label>Confirm Password:</label><br>
+            <input type="password" name="confirmpassword" required><br><br>
+
+            <!-- RADIO BUTTONS -->
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+            <input type="radio" name="gender" value="other"> Other
+            <br><br>
+
+            <!-- CHECKBOXES -->
+            <label>Hobbies:</label><br>
+            <input type="checkbox" name="hobby" value="reading"> Reading
+            <input type="checkbox" name="hobby" value="sports"> Sports
+            <input type="checkbox" name="hobby" value="music"> Music
+            <br><br>
+
+            <!-- DROPDOWN LIST -->
+            <label>Select Course:</label><br>
+            <select name="course">
+                <option value="">-- Choose a course --</option>
+                <option value="bca">BCA</option>
+                <option value="bba">BBA</option>
+
+
