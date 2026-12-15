@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+
+    <style>
+        body {
+            background-color: lightyellow;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        label {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>College Student Registration Form</h1>
+
+    <!-- form tag: wraps all the input fields -->
+    <form>
+
+        <!-- TEXT FIELDS -->
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname" placeholder="Enter your name"><br><br>
+
+        <label>Email:</label><br>
+        <input type="text" name="email" placeholder="Enter your email"><br><br>
+
+        <!-- PASSWORD FIELDS -->
+        <label>Password:</label><br>
+        <input type="password" name="password"><br><br>
+
+        <label>Confirm Password:</label><br>
+        <input type="password" name="confirmpassword"><br><br>
+
+        <!-- RADIO BUTTONS: only one can be selected (same name) -->
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other
+        <br><br>
+
+        <!-- CHECKBOXES: many can be selected -->
+        <label>Hobbies:</label><br>
+        <input type="checkbox" name="hobby" value="reading"> Reading
+        <input type="checkbox" name="hobby" value="sports"> Sports
+        <input type="checkbox" name="hobby" value="music"> Music
+        <br><br>
+
+        <!-- DROPDOWN LIST -->
+        <label>Select Course:</label><br>
+        <select name="course">
+            <option value="">-- Choose a course --</option>
+            <option value="bca">BCA</option>
+            <option value="bba">BBA</option>
+            <option value="btech">B.Tech</option>
+            <option value="bcom">B.Com</option>
+        </select>
+        <br><br>
+
+        <!-- TEXT AREA -->
+        <label>Address:</label><br>
+        <textarea name="address" rows="4" cols="30" placeholder="Enter your address"></textarea>
+        <br><br>
+
+        <!-- BUTTONS -->
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+        <button type="button">Cancel</button>
+
+    </form>
+
+</body>
+</html>
